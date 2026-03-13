@@ -1,0 +1,11 @@
+# Secrets
+backend/.env
+
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Editor / OS
+*.swp
+.DS_Store

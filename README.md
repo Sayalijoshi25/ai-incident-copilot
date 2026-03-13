@@ -34,28 +34,6 @@ This pipeline forms the foundation for a larger **AI-assisted incident response 
 ---
 
 # Project Structure
-ai-incident-copilot
-│
-├── backend
-│ ├── app
-│ │ ├── api
-│ │ │ └── logs.py
-│ │ ├── schemas
-│ │ │ └── log_event.py
-│ │ ├── services
-│ │ │ └── slack_notifier.py
-│ │ └── main.py
-│ │
-│ ├── requirements.txt
-│ └── .env
-│
-├── logs
-│ └── app.log
-│
-├── scripts
-│ └── log_monitor.py
-│
-└── README.md
 
 <img width="204" height="365" alt="Screenshot 2026-03-13 at 12 58 03 PM" src="https://github.com/user-attachments/assets/b686293f-c866-4704-bcf4-77de605c6914" />
 

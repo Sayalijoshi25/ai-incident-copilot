@@ -57,6 +57,7 @@ ai-incident-copilot
 │
 └── README.md
 
+<img width="204" height="365" alt="Screenshot 2026-03-13 at 12 58 03 PM" src="https://github.com/user-attachments/assets/b686293f-c866-4704-bcf4-77de605c6914" />
 
 ---
 
